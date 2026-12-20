@@ -2,7 +2,7 @@
 
 These examples show how to use a team puzzle, a familiar board structure, or a difficulty ladder in a lesson. Adapt each example to the learners, curriculum, available materials, and local context.
 
-## 1. Planetary Rescue
+## Planetary Rescue
 
 | Element | Design |
 |---|---|
@@ -26,7 +26,7 @@ Design lessons:
 
 Check pacing with `scripts/simulate_path.py` on a loop board (see `tools/guardians_loop.json`).
 
-## 2. Five-senses box game
+## Five-senses box game
 
 - Board: a short circuit with a cooperative finish rather than a fastest-finisher-only win.
 - Components: learner-made tokens and one spinner or die.
@@ -37,38 +37,38 @@ Check pacing with `scripts/simulate_path.py` on a loop board (see `tools/guardia
 
 Takeaway: making the components can itself support the learning objective.
 
-## 3. Multiplication bingo
+## Multiplication bingo
 
 - Mechanic: draw a number card, solve a multiplication problem, then cover the matching product on a personal or shared board.
 - Optional reward: offer an extra team draw for explaining a strategy, not just for finishing first.
 - Takeaway: keep a familiar matching structure and make each turn practise the target skill.
 
-## 4. Unplugged coding quest
+## Unplugged coding quest
 
 - Process: define the learning objective, choose an age-appropriate audience, select a small set of commands, create a paper board, then test and revise it with learners.
 - Theme: a team navigates a route to recover a useful object.
 - Purpose: practise sequences, loops, and conditions without requiring devices.
 
-## 5. Grid navigation coding game
+## Grid navigation coding game
 
 - Goal: move a token from a start point to a destination on a map.
 - On each turn, choose a command card that matches the current challenge. Correct sequences move the token; a compass or coordinate grid adds a navigation concept.
 - Three progress levels can move from single commands to loops and conditional routes.
 - Takeaway: one board can support several difficulty levels without changing its basic rules.
 
-## 6. Choose, Explain, Teach
+## Choose, Explain, Teach
 
 An end-of-unit review structure. Each learner chooses a prompt that fits their preferred way to explain a concept: draw it, act it out silently, explain it with a clue, or describe it without a short list of key words.
 
 Takeaway: choice lets different learners contribute. Use original prompts and avoid copying commercial rules or artwork.
 
-## 7. School-area quest
+## School-area quest
 
 - Teams follow a chain of clues through approved locations. A task at one station points to the next; the final station contains a shared puzzle.
 - Learning aims can include map reading, observation, reading comprehension, or course content.
 - Design notes: vary station types, avoid dead ends, and provide a backup clue at every stop. Confirm permissions and accessibility in advance.
 
-## 8. Build challenge ladder
+## Build challenge ladder
 
 - Levels: individual model, shared model, then a system model that solves a stated problem.
 - Give every group equal materials and a short time limit. Invite each group to explain what changed and why.
