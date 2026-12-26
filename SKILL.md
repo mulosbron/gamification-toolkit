@@ -1,6 +1,6 @@
 ---
 name: gamification-toolkit
-description: Route educational game and gamification work to specialist agents for board games, card games, escape games, digital progression, and motivation engineering. Includes 35 references and 14 Python design tools.
+description: Route educational game and gamification work to specialist agents for board games, card games, escape games, digital progression, and motivation engineering. Includes 36 references and 14 Python design tools.
 version: 1.0.0
 language: en
 ---
@@ -59,7 +59,7 @@ Do not invent hard constraints, platform features, prices, age limits, or eviden
 - Card games: `references/adapting-known-games.md`, `references/card-deck-design.md`, `references/feedback-card-design.md`, `references/flash-card-activities.md`, `references/card-game-mechanics.md`, `references/card-game-playtesting.md`, and `references/team-card-challenges.md`. Tools: `scripts/deck_check.py`, `scripts/deal_sim.py`, and related card-game scripts.
 - Digital gamification: `references/digital-game-mechanics.md`, `references/immersive-learning-technology.md`, `references/gamification-platforms.md`, `references/course-progression-arcs.md`, `references/gamification-design-model.md`, `references/storytelling-and-player-journeys.md`, and `references/student-game-creation.md`. Tools: `scripts/xp_curve.py`, `scripts/unlock_plan.py`, and related gamification scripts.
 - Escape games: `references/escape-game-design-process.md`, `references/escape-room-hints-and-debrief.md`, `references/hook-model-lesson-plan.md`, `references/digital-escape-game-design.md`, `references/locks-and-puzzle-design.md`, `references/escape-game-scenarios.md`, and `references/escape-game-warmups.md`. Tools: `scripts/validate_chain.py`, `scripts/cipher_kit.py`, and related escape-game scripts.
-- Motivation and game systems: `references/game-design-diagnosis.md`, `references/feedback-and-core-loops.md`, `references/flow-and-player-journey.md`, `references/player-motivation-theory.md`, `references/octalysis-motivation-drives.md`, `references/player-types-and-personas.md`, and `references/reward-design.md`. Tools: `scripts/audit_design.py`, `scripts/reward_ladder.py`, and `scripts/flow_curve.py`.
+- Motivation and game systems: `references/game-design-diagnosis.md`, `references/rules-magic-circle-and-play-types.md`, `references/feedback-and-core-loops.md`, `references/flow-and-player-journey.md`, `references/player-motivation-theory.md`, `references/octalysis-motivation-drives.md`, `references/player-types-and-personas.md`, and `references/reward-design.md`. Tools: `scripts/audit_design.py`, `scripts/reward_ladder.py`, and `scripts/flow_curve.py`.
 - Reusable JSON/CSV inputs: `tools/`.
 
 Run `python scripts/validate_skillset.py` to verify the flat layout, local Markdown links, examples, and script smoke cases. Run `python -m pytest -p no:cacheprovider scripts -q` for the regression suite when pytest is available.

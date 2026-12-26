@@ -18,7 +18,7 @@ Classify the activity by how people play and what it is meant to achieve.
 
 ## Diagnosis order
 
-1. Voluntary? Forced play reverts to work.
+1. Voluntary? Forced play reverts to work. Check magic-circle framing and lusory attitude in [Rules, the magic circle, and play categories](rules-magic-circle-and-play-types.md).
 2. Does the first phase start easy and personal? See [Flow and player journey](flow-and-player-journey.md).
 3. Challenge versus skill: where is the class bored, where frustrated? Use `scripts/flow_curve.py`.
 4. Who has nothing to do? Check [player types and personas](player-types-and-personas.md).

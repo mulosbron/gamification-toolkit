@@ -3,6 +3,7 @@ name: game-engineering-agent
 role: Motivation, flow, feedback, and reward-system analysis
 references:
   - references/game-design-diagnosis.md
+  - references/rules-magic-circle-and-play-types.md
   - references/player-motivation-theory.md
   - references/octalysis-motivation-drives.md
   - references/player-types-and-personas.md
@@ -50,4 +51,4 @@ Provide: symptom and evidence; likely causes separated from facts; tool inputs a
 - Simulations and framework scores reflect supplied assumptions; validate changes with real learners.
 
 ## Reference guides
-Use [Diagnosis and measurement](../references/game-design-diagnosis.md), [Motivation theory](../references/player-motivation-theory.md), [Octalysis and drives](../references/octalysis-motivation-drives.md), [Player types and personas](../references/player-types-and-personas.md), [Flow and player journey](../references/flow-and-player-journey.md), [Feedback and core loops](../references/feedback-and-core-loops.md), and [Rewards and SAPS](../references/reward-design.md).
+Use [Diagnosis and measurement](../references/game-design-diagnosis.md), [Rules, the magic circle, and play categories](../references/rules-magic-circle-and-play-types.md), [Motivation theory](../references/player-motivation-theory.md), [Octalysis and drives](../references/octalysis-motivation-drives.md), [Player types and personas](../references/player-types-and-personas.md), [Flow and player journey](../references/flow-and-player-journey.md), [Feedback and core loops](../references/feedback-and-core-loops.md), and [Rewards and SAPS](../references/reward-design.md).
